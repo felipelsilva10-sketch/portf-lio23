@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos</title>
+
+    <link rel="stylesheet" href="projetos.css">
+    <script src="projetos.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h2>Portfólio Escolar</h2>
+
+        <nav>
+            <a href="turmas.html">Turmas</a>
+            <a href="alunos.html">Alunos</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="portfólio.html">Portfólio</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="titulo">
+            <div>
+                <h1>Projetos</h1>
+                <p>Um projeto pertence a um aluno, e cada aluno pode ter até 10.</p>
+            </div>
+
+            <button onclick="limparFormulario()">Novo projeto</button>
+        </div>
+
+        <div class="conteudo">
+
+            <section class="formulario">
+
+                <h2>Cadastrar projeto</h2>
+
+                <form id="form-projeto">
+
+                    <label>Título</label>
+                    <input type="text" id="titulo" placeholder="Título do projeto" required>
+
+                    <label>Aluno</label>
+                    <select id="aluno" required>
+                    </select>
+
+                    <label>Tecnologias utilizadas</label>
+                    <input type="text" id="tecnologias" placeholder="C#, SQL Server" required>
+
+                    <label>Link de acesso</label>
+                    <input type="url" id="link" placeholder="https://">
+
+                    <label>Descrição</label>
+                    <textarea id="descricao" placeholder="Descreva o projeto" required></textarea>
+
+                    <label>Imagem ou vídeo</label>
+                    <input type="file" id="midia" accept="image/*,video/*">
+
+                    <small>Limite do arquivo: 1 MB.</small>
+
+                    <button type="submit" id="salvar">Salvar</button>
+
+                    <button type="button" class="limpar" onclick="limparFormulario()">Limpar</button>
+
+                </form>
+
+            </section>
+
+            <section class="lista">
+
+                <h2>Projetos cadastrados</h2>
+
+                <div id="lista-projetos"></div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

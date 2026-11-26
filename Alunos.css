@@ -1,0 +1,183 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito", sans-serif;
+}
+
+body {
+    background-color: #F7F6FC;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: white;
+    border-bottom: 1px solid #E5DFF0;
+}
+
+header h2 {
+    color: #6042D7;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 700;
+}
+
+a:hover {
+    color: #6042D7;
+}
+
+main {
+    padding: 40px 5%;
+}
+
+.titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.titulo p {
+    color: #777;
+    margin-top: 5px;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #6042D7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5032C4;
+}
+
+.conteudo {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.formulario, .lista {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #E5DFF0;
+    border-radius: 15px;
+}
+
+.formulario {
+    width: 35%;
+}
+
+.lista {
+    width: 65%;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-weight: 700;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DCD5ED;
+    border-radius: 8px;
+}
+
+.limpar {
+    background-color: white;
+    color: #6042D7;
+    border: 1px solid #6042D7;
+    margin-left: 8px;
+}
+
+.lista-alunos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.aluno {
+    padding: 20px;
+    border: 1px solid #E5DFF0;
+    border-radius: 12px;
+}
+
+.aluno h3 {
+    margin-bottom: 15px;
+}
+
+.aluno p {
+    margin-bottom: 8px;
+    color: #777;
+}
+
+.acoes {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.acoes button {
+    background: none;
+    color: #6042D7;
+    padding: 0;
+}
+
+@media (max-width: 900px) {
+
+    .conteudo {
+        flex-direction: column;
+    }
+
+    .formulario, .lista {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    header, .titulo {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    .campos, .lista-alunos {
+        grid-template-columns: 1fr;
+    }
+}

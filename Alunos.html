@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alunos</title>
+
+    <link rel="stylesheet" href="alunos.css">
+    <script src="alunos.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h2>Portfólio Escolar</h2>
+
+        <nav>
+            <a href="turmas.html">Turmas</a>
+            <a href="alunos.html">Alunos</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="portfólio.html">Portfólio</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="titulo">
+            <div>
+                <h1>Alunos</h1>
+                <p>Cada aluno pertence a uma turma.</p>
+            </div>
+
+            <button onclick="limparFormulario()">Novo aluno</button>
+        </div>
+
+        <div class="conteudo">
+
+            <section class="formulario">
+
+                <h2>Cadastrar aluno</h2>
+
+                <form id="form-aluno">
+
+                    <div class="campos">
+
+                        <div class="campo">
+                            <label>Nome</label>
+                            <input type="text" id="nome"
+                                placeholder="Nome completo" required>
+                        </div>
+
+                        <div class="campo">
+                            <label>E-mail</label>
+                            <input type="email" id="email"
+                                placeholder="aluno@email.com" required>
+                        </div>
+
+                        <div class="campo">
+                            <label>Matrícula</label>
+                            <input type="text" id="matricula"
+                                placeholder="000000" required>
+                        </div>
+
+                        <div class="campo">
+                            <label>Turma</label>
+                            <select id="turma" required>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" id="salvar">Salvar</button>
+
+                    <button type="button" class="limpar"
+                        onclick="limparFormulario()">Limpar</button>
+
+                </form>
+
+            </section>
+
+            <section class="lista">
+
+                <h2>Alunos cadastrados</h2>
+
+                <div id="lista-alunos"></div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
