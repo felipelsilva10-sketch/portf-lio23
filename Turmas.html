@@ -1,11 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Turmas</title>
-    <link rel="stylesheet" href="turmas.css">
+
+    <link rel="stylesheet" href="Turmas.css">
     <script src="turmas.js" defer></script>
 </head>
 
@@ -15,14 +16,15 @@
         <h2>Portfólio Escolar</h2>
 
         <nav>
-            <a href="turmas.html">Turmas</a>
-            <a href="alunos.html">Alunos</a>
-            <a href="projetos.html">Projetos</a>
+            <a href="Turmas.html">Turmas</a>
+            <a href="Alunos.html">Alunos</a>
+            <a href="Projetos.html">Projetos</a>
             <a href="portfólio.html">Portfólio</a>
         </nav>
     </header>
 
     <main>
+
         <div class="titulo">
             <div>
                 <h1>Turmas</h1>
@@ -35,12 +37,16 @@
         <div class="conteudo">
 
             <section class="formulario">
+
                 <h2>Cadastrar turma</h2>
 
                 <form id="form-turma">
 
                     <label>Nome</label>
                     <input type="text" id="nome" placeholder="Ex.: Turma 1A" required>
+
+                    <label>Descrição</label>
+                    <input type="text" id="descricao" placeholder="Descrição da turma">
 
                     <label>Período</label>
                     <select id="periodo">
@@ -53,17 +59,25 @@
                     <input type="text" id="professor" placeholder="Nome do professor" required>
 
                     <button type="submit" id="salvar">Salvar</button>
-                    <button type="button" onclick="limparFormulario()" class="limpar">Limpar</button>
+
+                    <button type="button" onclick="limparFormulario()" class="limpar">
+                        Limpar
+                    </button>
 
                 </form>
+
             </section>
 
             <section class="lista">
+
                 <h2>Turmas cadastradas</h2>
+
                 <div id="lista-turmas"></div>
+
             </section>
 
         </div>
+
     </main>
 
 </body>
