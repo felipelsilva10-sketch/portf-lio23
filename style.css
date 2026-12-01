@@ -38,6 +38,11 @@ header{
 .logo span{
     color: #9986EC;
 }
+nav{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
 nav ul{
     display: flex;
     gap: 40px;
