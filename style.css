@@ -4,9 +4,7 @@
     padding: 0;
     font-family: "Nunito", sans-serif;
 }
-html{
-    scroll-behavior: smooth; /* rolagem suave ao clicar no menu */
-}
+
 body{
     background-color: #F9FAFF;
 }
@@ -15,7 +13,7 @@ a{
     color: black;
 }
 
-/* ===== Menu (nav) ===== */
+
 header{
     display: flex;
     justify-content: space-between;
@@ -38,6 +36,11 @@ header{
 .logo span{
     color: #9986EC;
 }
+nav{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
 nav ul{
     display: flex;
     gap: 40px;
@@ -53,7 +56,7 @@ nav a{
     padding: 4px 0;
     transition: color 0.2s;
 }
-/* linha animada embaixo do link */
+
 nav a::after{
     content: "";
     position: absolute;
@@ -72,13 +75,13 @@ nav a:hover::after{
     width: 100%;
 }
 
-/* ===== Seções ===== */
+
 section, main{
     width: 100%;
     display: flex;
     justify-content: space-between;
     padding: 120px 0 0 120px;
-    scroll-margin-top: 40px; /* o título não fica escondido atrás do menu */
+    scroll-margin-top: 40px; 
 }
 .img-header{
     margin-top: -120px;
@@ -116,7 +119,7 @@ h2{
     gap: 32px;
 }
 
-/* ===== Botões ===== */
+
 .botoes{
     display: flex;
     gap: 16px;
@@ -152,7 +155,6 @@ h2{
     transform: translateY(-3px);
 }
 
-/* ===== Sobre mim ===== */
 #sobre{
     flex-direction: column;
     align-items: center;
@@ -171,8 +173,8 @@ h2{
     width: 100%;
     padding: 34px;
     background-color: #fff;
-    border: 2px solid #E4DEFB;          /* borda lilás clara */
-    border-top: 6px solid #9986EC;      /* faixa roxa em cima */
+    border: 2px solid #E4DEFB;         
+    border-top: 6px solid #9986EC;      
     border-radius: 24px;
     transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
 }
@@ -191,7 +193,7 @@ h2{
     line-height: 150%;
 }
 
-/* ===== Projetos ===== */
+
 main{
     flex-direction: column;
     justify-content: center;
@@ -215,7 +217,7 @@ article:hover{
 .invertido{
     flex-direction: row-reverse;
 }
-/* ">" pega só as duas metades do card, e não as divs de dentro */
+
 article > div{
     width: 50%;
 }
@@ -243,7 +245,6 @@ article img{
     line-height: 150%;
 }
 
-/* Ícones das tecnologias */
 .tecnologias{
     display: flex;
     align-items: center;
@@ -267,7 +268,7 @@ article img{
     transform: scale(1.15);
 }
 
-/* ===== Rodapé ===== */
+
 footer{
     width: 100%;
     padding: 80px 0 40px;
