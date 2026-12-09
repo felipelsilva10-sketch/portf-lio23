@@ -124,13 +124,14 @@ small {
     border: 1px solid #6042D7;
 }
 
-.lista-projetos {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+#lista-projetos {
+    display: flex;
+    flex-wrap: wrap;
     gap: 15px;
 }
 
 .projeto {
+    width: 48%;
     padding: 20px;
     border: 1px solid #E5DFF0;
     border-radius: 12px;
@@ -171,7 +172,6 @@ small {
 }
 
 @media (max-width: 900px) {
-
     .conteudo {
         flex-direction: column;
     }
@@ -182,7 +182,6 @@ small {
 }
 
 @media (max-width: 600px) {
-
     header, .titulo {
         flex-direction: column;
         gap: 20px;
@@ -192,7 +191,11 @@ small {
         flex-wrap: wrap;
     }
 
-    .lista-projetos {
-        grid-template-columns: 1fr;
+    #lista-projetos {
+        flex-direction: column;
+    }
+
+    .projeto {
+        width: 100%;
     }
 }
