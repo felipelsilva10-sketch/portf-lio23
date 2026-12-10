@@ -24,7 +24,7 @@ header{
     top: 0;
     z-index: 10;
     background-color: rgba(255, 255, 255, 0.75);
-    backdrop-filter: blur(10px); /* efeito de vidro fosco */
+    backdrop-filter: blur(10px); 
     border-bottom: 1px solid #E8ECF4;
     box-shadow: 0 2px 16px rgba(0, 0, 0, 0.04);
 }
